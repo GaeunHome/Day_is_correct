@@ -36,7 +36,7 @@
 1789#5#5
 ```
 
-上述前兩行分別是一正確格式表示的西元 1789 年 5 月 5 日。
+上述輸入是以正確格式表示的西元 1789 年 5 月 5 日。
 
 ### 輸出範例 1
 
@@ -74,13 +74,16 @@
 
 ```
 Day_is_correct/
-├── day_is_correct.c    # 主程式
+├── src/
+│   └── day_is_correct.c    # 主程式
+├── .gitignore
 └── README.md
 ```
 
 ## 編譯與執行
 
 ```bash
-gcc -o day_is_correct day_is_correct.c
-./day_is_correct
+mkdir -p build
+gcc -o build/day_is_correct src/day_is_correct.c
+./build/day_is_correct
 ```
